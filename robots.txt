@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nobledomainrush.github.io/battlefield-v-external-cheat-windows-x64-panel/sitemap.xml
